@@ -1,0 +1,29 @@
+:root {
+  --color-page: #ece4d7;
+  --color-text: #58463b;
+  --color-heading: #3f3029;
+  --color-muted: #6e5b4e;
+  --color-name: #776456;
+  --color-accent: #7b5d4d;
+  --color-button-dark: #6a5044;
+  --color-soft-panel: rgba(255, 255, 255, 0.23);
+  --color-field: rgba(255, 255, 255, 0.44);
+  --color-error: #8d3830;
+  --color-focus: #3f3029;
+  --dress-black: #111111;
+  --dress-charcoal: #292929;
+  --dress-graphite: #414141;
+  --dress-soft-black: #595959;
+  --font-heading: "Cormorant Garamond", Georgia, serif;
+  --font-script: "Great Vibes", cursive;
+  --font-body: "Montserrat", Arial, sans-serif;
+  --page-width: 460px;
+  --content-width: 420px;
+  --narrow-width: 378px;
+  --section-padding-x: 20px;
+  --section-padding-y: 35px;
+  --transition: 220ms ease;
+  --reveal-duration: 760ms;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}

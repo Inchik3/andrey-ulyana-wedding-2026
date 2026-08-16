@@ -1,0 +1,66 @@
+@media (max-width: 374px) {
+  :root {
+    --section-padding-x: 20px;
+    --section-padding-y: 35px;
+  }
+
+  .page {
+    width: calc(100% - 15px);
+  }
+
+  .hero__title {
+    font-size: 52px;
+  }
+
+  .calendar {
+    padding: 18px;
+  }
+
+  .program__item {
+    grid-template-columns: 68px 1fr;
+    gap: 14px;
+  }
+
+  .program__item::before {
+    left: 67px;
+  }
+
+  .program__time {
+    font-size: 25px;
+  }
+
+  .music-toggle {
+    right: max(16px, env(safe-area-inset-right, 0px) + 16px);
+    bottom: max(16px, var(--safe-bottom) + 16px);
+    width: 54px;
+    height: 54px;
+  }
+}
+
+@media (min-width: 375px) and (max-width: 767px) {
+  .page {
+    width: calc(100% - 15px);
+  }
+
+}
+
+@media (min-width: 768px) {
+  .page {
+    width: var(--page-width);
+  }
+
+  .hero {
+    min-height: 100vh;
+  }
+
+  .hero__inner {
+    width: 430px;
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 1024px) {
+  .music-toggle {
+    right: calc(50% - 230px + 22px);
+  }
+}

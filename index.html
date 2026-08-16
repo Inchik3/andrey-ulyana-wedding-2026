@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Свадебное приглашение Андрея и Ульяны на 31 октября 2026 года.">
+    <title>Андрей & Ульяна — свадебное приглашение</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/reset.css?v=20260724-letter-bg">
+    <link rel="stylesheet" href="css/variables.css?v=20260724-letter-bg">
+    <link rel="stylesheet" href="css/styles.css?v=20260724-letter-bg">
+    <link rel="stylesheet" href="css/animations.css?v=20260724-letter-bg">
+    <link rel="stylesheet" href="css/responsive.css?v=20260724-letter-bg">
+  </head>
+  <body>
+    <main class="page">
+      <section class="screen hero" aria-labelledby="heroTitle">
+        <div class="hero__inner reveal">
+          <p class="hero__eyebrow" data-config="invitation.eyebrow">приглашение на свадьбу</p>
+          <h1 class="hero__title" id="heroTitle">
+            <span data-config="couple.groomName">Андрей</span>
+            <span class="hero__amp" aria-hidden="true">&</span>
+            <span data-config="couple.brideName">Ульяна</span>
+          </h1>
+          <div class="hero__date" aria-label="31 октября 2026 года">
+            <span>октябрь</span>
+            <strong>31</strong>
+            <span>2026</span>
+          </div>
+          <a class="hero__down" href="#invite" aria-label="Перейти к приглашению">⌄</a>
+        </div>
+      </section>
+
+      <section class="screen invite" id="invite" aria-labelledby="inviteTitle">
+        <div class="invite__media reveal">
+          <img class="invite__image" src="assets/images/couple.jpg" width="979" height="1280" alt="Андрей и Ульяна" decoding="async">
+        </div>
+        <div class="invite__content reveal">
+          <h2 class="section-title" id="inviteTitle" data-config="invitation.greeting">Родные и близкие!</h2>
+          <p class="invite__subtitle" data-config="invitation.title">Мы женимся!</p>
+          <div class="invite__text" data-render="invitationParagraphs"></div>
+        </div>
+      </section>
+
+      <section class="screen calendar-section" aria-labelledby="calendarTitle">
+        <div class="section-kicker reveal">save the date</div>
+        <h2 class="section-title reveal" id="calendarTitle" data-config="wedding.dateText">31 октября 2026</h2>
+        <div class="calendar reveal" id="calendar" aria-label="Календарь октября 2026 года"></div>
+      </section>
+
+      <section class="screen location" aria-labelledby="locationTitle">
+        <div class="location__content reveal" data-location="ceremony">
+          <p class="section-kicker">Место проведения</p>
+          <h2 class="section-title" id="locationTitle"></h2>
+          <h3 class="location__venue"></h3>
+          <p class="location__address"></p>
+          <img class="location__image" src="assets/images/venue.webp" width="1280" height="853" alt="Гостиничный комплекс Приазовье" loading="lazy" decoding="async">
+          <a class="button button--map location__map" href="#" target="_blank" rel="noopener noreferrer">Построить маршрут</a>
+        </div>
+      </section>
+
+      <section class="screen program" aria-labelledby="programTitle">
+        <h2 class="section-title reveal" id="programTitle">Программа дня</h2>
+        <div class="program__list" id="scheduleList"></div>
+      </section>
+
+      <section class="screen dress" aria-labelledby="dressTitle">
+        <div class="dress__content reveal">
+          <h2 class="section-title section-title--mixed" id="dressTitle">Dress Code</h2>
+          <p class="dress__name" data-config="dressCode.name">В ЧЕМ ДУШЕ УГОДНО</p>
+          <p class="dress__russian" data-config="dressCode.russianName">Свободный стиль</p>
+          <p class="dress__text" data-config="dressCode.text"></p>
+          <div class="dress__colors" id="dressColors" aria-label="Палитра дресс-кода"></div>
+        </div>
+      </section>
+
+      <section class="screen timer-section" aria-labelledby="timerTitle">
+        <h2 class="timer-section__title reveal" id="timerTitle">До свадьбы осталось</h2>
+        <div class="timer reveal" id="timer" aria-live="polite">
+          <div class="timer__item">
+            <span class="timer__number" data-time="days">0</span>
+            <span class="timer__label">дней</span>
+          </div>
+          <div class="timer__item">
+            <span class="timer__number" data-time="hours">0</span>
+            <span class="timer__label">часов</span>
+          </div>
+          <div class="timer__item">
+            <span class="timer__number" data-time="minutes">0</span>
+            <span class="timer__label">минут</span>
+          </div>
+          <div class="timer__item">
+            <span class="timer__number" data-time="seconds">0</span>
+            <span class="timer__label">секунд</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="screen rsvp" aria-labelledby="rsvpTitle">
+        <div class="rsvp__content reveal">
+          <h2 class="section-title" id="rsvpTitle" data-config="rsvp.title">Анкета гостя</h2>
+          <p class="rsvp__deadline" data-config="rsvp.deadlineText">Пожалуйста, подтвердите присутствие до 31 октября 2026.</p>
+          <form class="rsvp__form" id="rsvpForm" novalidate>
+            <div class="form-field">
+              <label class="form-field__label" for="guestName">Имя и фамилия</label>
+              <input class="form-field__control" id="guestName" name="fullName" type="text" autocomplete="name" placeholder="Например: Иван Иванов" aria-describedby="guestNameError">
+              <p class="form-field__error" id="guestNameError"></p>
+            </div>
+
+            <fieldset class="form-field">
+              <legend class="form-field__label">Сможете ли присутствовать?</legend>
+              <div class="choice-list" id="attendanceOptions"></div>
+              <p class="form-field__error" id="attendanceError"></p>
+            </fieldset>
+
+            <fieldset class="form-field drinks-panel" id="drinksPanel">
+              <legend class="form-field__label" data-config="rsvp.drinksQuestion">Что предпочитаете из напитков?</legend>
+              <div class="choice-list" id="drinksOptions"></div>
+              <p class="form-field__error" id="drinksError"></p>
+            </fieldset>
+
+            <div class="form-field">
+              <label class="form-field__label" for="guestComment">Комментарий</label>
+              <textarea class="form-field__control form-field__control--textarea" id="guestComment" name="comment" rows="4" placeholder="Комментарий или пожелание"></textarea>
+            </div>
+
+            <button class="button button--submit" type="submit" id="rsvpSubmit">Отправить</button>
+            <p class="rsvp__status" id="rsvpStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="screen final" aria-labelledby="finalTitle">
+        <div class="final__content reveal">
+          <p class="final__kicker">ждём вас</p>
+          <h2 class="final__title" id="finalTitle" data-config="couple.combinedName">Андрей & Ульяна</h2>
+          <p class="final__date" data-config="wedding.dateNumeric">31.10.2026</p>
+        </div>
+      </section>
+    </main>
+
+    <button class="music-toggle" type="button" id="musicButton" aria-label="Включить музыку" aria-pressed="false">
+    </button>
+    <audio id="backgroundMusic" preload="metadata" loop>
+      <source src="assets/audio/wedding-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="js/config.js?v=20260724-letter-bg" defer></script>
+    <script src="js/calendar.js?v=20260724-letter-bg" defer></script>
+    <script src="js/countdown.js?v=20260724-letter-bg" defer></script>
+    <script src="js/animations.js?v=20260724-letter-bg" defer></script>
+    <script src="js/music.js?v=20260724-letter-bg" defer></script>
+    <script src="js/rsvp.js?v=20260724-letter-bg" defer></script>
+    <script src="js/app.js?v=20260724-letter-bg" defer></script>
+  </body>
+</html>
