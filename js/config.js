@@ -6,10 +6,10 @@ const weddingConfig = {
   },
 
   wedding: {
-    dateISO: "2026-10-31T15:30:00+03:00",
+    dateISO: "2026-10-31T16:00:00+03:00",
     dateText: "31 октября 2026",
     dateNumeric: "31.10.2026",
-    countdownTarget: "2026-10-31T15:30:00+03:00",
+    countdownTarget: "2026-10-31T16:00:00+03:00",
     rsvpDeadline: "31 октября 2026"
   },
 
@@ -29,8 +29,8 @@ const weddingConfig = {
       title: "Приазовье",
       venue: "Гостиничный комплекс «Приазовье»",
       address: "Таганрог, улица Бабушкина, 2Д",
-      guestArrivalTime: "15:30",
-      eventTime: "16:00",
+      guestArrivalTime: "16:00",
+      eventTime: "16:30",
       mapUrl: "https://yandex.ru/maps/?text=%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D1%80%D0%BE%D0%B3%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%91%D0%B0%D0%B1%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0%2C%202%D0%94",
       image: "assets/images/venue.webp"
     }
@@ -38,18 +38,18 @@ const weddingConfig = {
 
   schedule: [
     {
-      time: "15:30",
+      time: "16:00",
       title: "Сбор гостей",
       description: "Начало сбора гостей"
     },
     {
-      time: "16:00",
+      time: "16:30",
       title: "Выездная церемония",
       description: "Торжественный момент"
     },
     {
       time: "17:00",
-      title: "Праздничный ужин",
+      title: "Банкет",
       description: "Начало праздничной части"
     }
   ],
